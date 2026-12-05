@@ -105,10 +105,10 @@ export default function HomeDeals() {
                       <div
                         key={c.id}
                         onClick={() => setLightbox(c)}
-                        className="flex-shrink-0 w-[85vw] sm:w-[480px] lg:w-[560px] snap-start bg-white rounded-xl shadow-md overflow-hidden cursor-pointer hover:shadow-xl transition"
+                        className="flex-shrink-0 w-40 sm:w-48 lg:w-52 snap-start bg-white rounded-xl shadow-md overflow-hidden cursor-pointer hover:shadow-xl transition"
                       >
-                        <div className="bg-gray-900 flex items-center justify-center">
-                          <img src={c.imageUrl} alt={c.business || 'Deal'} loading="lazy" className="w-full object-contain" />
+                        <div className="w-full aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                          <img src={c.imageUrl} alt={c.business || 'Deal'} loading="lazy" className="w-full h-full object-cover" />
                         </div>
                         {(c.business || c.title) && (
                           <div className="p-3">
