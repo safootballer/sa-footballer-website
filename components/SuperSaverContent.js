@@ -160,8 +160,8 @@ export default function SuperSaverContent() {
           </div>
         ) : (
           <div style={{
-            display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(230px, 1fr))',
-            gap: '1.5rem', paddingBottom: '4rem',
+            display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))',
+            gap: '1.25rem', paddingBottom: '4rem',
           }}>
             {coupons.map((c) => (
               <div key={c.id} onClick={() => setLightbox(c)} style={{
@@ -172,10 +172,10 @@ export default function SuperSaverContent() {
                 onMouseEnter={(e) => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.borderColor = '#2ca3ee' }}
                 onMouseLeave={(e) => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.borderColor = 'rgba(44,163,238,0.22)' }}
               >
-                <div style={{ background: '#000' }}>
+                <div style={{ background: '#f3f4f6', width: '100%', aspectRatio: '1 / 1', overflow: 'hidden' }}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={c.imageUrl} alt={c.title || c.business || 'Deal'} loading="lazy"
-                    style={{ width: '100%', display: 'block' }} />
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                 </div>
                 <div style={{ padding: '0.8rem' }}>
                   <div style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: '1rem', color: '#fff', lineHeight: 1.2 }}>
